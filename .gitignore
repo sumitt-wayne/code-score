@@ -1,0 +1,19 @@
+cat > .gitignore << 'EOF'
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+EOF

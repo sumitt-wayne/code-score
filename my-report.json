@@ -1,0 +1,2918 @@
+{
+  "projectPath": "./src",
+  "timestamp": "2026-02-14T13:08:02.378Z",
+  "summary": {
+    "totalFiles": 36,
+    "totalLines": 1628,
+    "averageComplexity": 1.2,
+    "averageMaintainability": 54.19,
+    "riskyFiles": 2,
+    "issueCount": {
+      "critical": 0,
+      "high": 19,
+      "medium": 4,
+      "low": 0
+    }
+  },
+  "score": {
+    "complexity": 9.4,
+    "maintainability": 5.42,
+    "codeQuality": 8.12,
+    "overall": 7.82
+  },
+  "files": [
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/analyzer/index.ts",
+      "fileSize": 98,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/analyzer/project-analyzer.ts",
+      "fileSize": 6334,
+      "linesOfCode": 181,
+      "complexity": {
+        "total": 34,
+        "average": 2,
+        "max": 6,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 27,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 41,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 6,
+            "line": 83,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 88,
+            "column": 41
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 142,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 144,
+            "column": 42
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 146,
+            "column": 25
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 148,
+            "column": 25
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 151,
+            "column": 30
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 152,
+            "column": 26
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 153,
+            "column": 28
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 154,
+            "column": 25
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 157,
+            "column": 42
+          },
+          {
+            "name": "anonymous",
+            "complexity": 4,
+            "line": 175,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 4,
+            "line": 179,
+            "column": 11
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 199,
+            "column": 14
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 200,
+            "column": 12
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 5,
+        "averageDepth": 2.59,
+        "deepestLocation": {
+          "line": 99,
+          "column": 62
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 10,
+            "statements": 6,
+            "line": 27
+          },
+          {
+            "name": "anonymous",
+            "lines": 38,
+            "statements": 22,
+            "line": 41
+          },
+          {
+            "name": "anonymous",
+            "lines": 55,
+            "statements": 19,
+            "line": 83
+          },
+          {
+            "name": "anonymous",
+            "lines": 23,
+            "statements": 7,
+            "line": 88
+          },
+          {
+            "name": "anonymous",
+            "lines": 29,
+            "statements": 11,
+            "line": 142
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 144
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 146
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 148
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 151
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 152
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 153
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 154
+          },
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 157
+          },
+          {
+            "name": "anonymous",
+            "lines": 28,
+            "statements": 15,
+            "line": 175
+          },
+          {
+            "name": "anonymous",
+            "lines": 20,
+            "statements": 13,
+            "line": 179
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 199
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 200
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 55,
+          "statements": 19,
+          "line": 83
+        }
+      },
+      "maintainabilityIndex": 24.24
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/analyzer/scorer.ts",
+      "fileSize": 3119,
+      "linesOfCode": 80,
+      "complexity": {
+        "total": 12,
+        "average": 1.33,
+        "max": 3,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 13,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 21,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 28,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 48,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 69,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 74,
+            "column": 33
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 76,
+            "column": 44
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 78,
+            "column": 24
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 80,
+            "column": 24
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 1.43,
+        "deepestLocation": {
+          "line": 70,
+          "column": 28
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 13
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 21
+          },
+          {
+            "name": "anonymous",
+            "lines": 16,
+            "statements": 5,
+            "line": 28
+          },
+          {
+            "name": "anonymous",
+            "lines": 17,
+            "statements": 6,
+            "line": 48
+          },
+          {
+            "name": "anonymous",
+            "lines": 25,
+            "statements": 10,
+            "line": 69
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 74
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 76
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 78
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 80
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 25,
+          "statements": 10,
+          "line": 69
+        }
+      },
+      "maintainabilityIndex": 37.94
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli.ts",
+      "fileSize": 441,
+      "linesOfCode": 16,
+      "complexity": {
+        "total": 1,
+        "average": 1,
+        "max": 1,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 18,
+            "column": 15
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 1,
+        "averageDepth": 1,
+        "deepestLocation": {
+          "line": 18,
+          "column": 21
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 18
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 3,
+          "statements": 2,
+          "line": 18
+        }
+      },
+      "maintainabilityIndex": 60.95
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/commands/analyze.ts",
+      "fileSize": 2683,
+      "linesOfCode": 75,
+      "complexity": {
+        "total": 10,
+        "average": 3.33,
+        "max": 6,
+        "functions": [
+          {
+            "name": "createAnalyzeCommand",
+            "complexity": 2,
+            "line": 14,
+            "column": 7
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 23,
+            "column": 12
+          },
+          {
+            "name": "runAnalysis",
+            "complexity": 6,
+            "line": 33,
+            "column": 0
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 7,
+        "averageDepth": 3.3,
+        "deepestLocation": {
+          "line": 72,
+          "column": 29
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "createAnalyzeCommand",
+            "lines": 18,
+            "statements": 9,
+            "line": 14
+          },
+          {
+            "name": "anonymous",
+            "lines": 8,
+            "statements": 7,
+            "line": 23
+          },
+          {
+            "name": "runAnalysis",
+            "lines": 54,
+            "statements": 34,
+            "line": 33
+          }
+        ],
+        "longestFunction": {
+          "name": "runAnalysis",
+          "lines": 54,
+          "statements": 34,
+          "line": 33
+        }
+      },
+      "maintainabilityIndex": 39.06
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/commands/index.ts",
+      "fileSize": 63,
+      "linesOfCode": 4,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 80.41
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/index.ts",
+      "fileSize": 81,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/ui/index.ts",
+      "fileSize": 83,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/ui/logger.ts",
+      "fileSize": 746,
+      "linesOfCode": 28,
+      "complexity": {
+        "total": 7,
+        "average": 1,
+        "max": 1,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 8,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 12,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 16,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 20,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 24,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 29,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 33,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 1,
+        "averageDepth": 1,
+        "deepestLocation": {
+          "line": 8,
+          "column": 37
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 8
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 12
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 16
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 20
+          },
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 24
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 29
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 33
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 4,
+          "statements": 3,
+          "line": 24
+        }
+      },
+      "maintainabilityIndex": 52.58
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/cli/ui/spinner.ts",
+      "fileSize": 725,
+      "linesOfCode": 37,
+      "complexity": {
+        "total": 9,
+        "average": 1.8,
+        "max": 2,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 10,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 18,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 25,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 32,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 38,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 1.92,
+        "deepestLocation": {
+          "line": 19,
+          "column": 22
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 7,
+            "statements": 2,
+            "line": 10
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 5,
+            "line": 18
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 5,
+            "line": 25
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 4,
+            "line": 32
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 5,
+            "line": 38
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 7,
+          "statements": 2,
+          "line": 10
+        }
+      },
+      "maintainabilityIndex": 48.58
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/index.ts",
+      "fileSize": 442,
+      "linesOfCode": 14,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 62.77
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/calculator.ts",
+      "fileSize": 2303,
+      "linesOfCode": 58,
+      "complexity": {
+        "total": 5,
+        "average": 1,
+        "max": 1,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 20,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 31,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 34,
+            "column": 44
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 38,
+            "column": 40
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 40,
+            "column": 41
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 1,
+        "averageDepth": 1,
+        "deepestLocation": {
+          "line": 20,
+          "column": 16
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 7,
+            "statements": 6,
+            "line": 20
+          },
+          {
+            "name": "anonymous",
+            "lines": 37,
+            "statements": 8,
+            "line": 31
+          },
+          {
+            "name": "anonymous",
+            "lines": 2,
+            "statements": 0,
+            "line": 34
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 38
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 40
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 37,
+          "statements": 8,
+          "line": 31
+        }
+      },
+      "maintainabilityIndex": 43.14
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/complexity.ts",
+      "fileSize": 2371,
+      "linesOfCode": 92,
+      "complexity": {
+        "total": 14,
+        "average": 2,
+        "max": 6,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 6,
+            "line": 15,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 84,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 86,
+            "column": 33
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 93,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 95,
+            "column": 35
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 101,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 102,
+            "column": 26
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 4,
+        "averageDepth": 2.09,
+        "deepestLocation": {
+          "line": 30,
+          "column": 37
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 65,
+            "statements": 33,
+            "line": 15
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 5,
+            "line": 84
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 86
+          },
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 4,
+            "line": 93
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 95
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 101
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 102
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 65,
+          "statements": 33,
+          "line": 15
+        }
+      },
+      "maintainabilityIndex": 35.83
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/index.ts",
+      "fileSize": 183,
+      "linesOfCode": 8,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 70.5
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/length.ts",
+      "fileSize": 1443,
+      "linesOfCode": 51,
+      "complexity": {
+        "total": 17,
+        "average": 3.4,
+        "max": 9,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 9,
+            "line": 13,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 42,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 44,
+            "column": 26
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 52,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 54,
+            "column": 33
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 4,
+        "averageDepth": 2,
+        "deepestLocation": {
+          "line": 24,
+          "column": 67
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 25,
+            "statements": 13,
+            "line": 13
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 4,
+            "line": 42
+          },
+          {
+            "name": "anonymous",
+            "lines": 2,
+            "statements": 0,
+            "line": 44
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 5,
+            "line": 52
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 54
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 25,
+          "statements": 13,
+          "line": 13
+        }
+      },
+      "maintainabilityIndex": 43.23
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/maintainability.ts",
+      "fileSize": 1367,
+      "linesOfCode": 41,
+      "complexity": {
+        "total": 8,
+        "average": 1.6,
+        "max": 3,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 12,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 33,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 42,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 45,
+            "column": 34
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 46,
+            "column": 37
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 2,
+        "averageDepth": 1.5,
+        "deepestLocation": {
+          "line": 34,
+          "column": 4
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 17,
+            "statements": 7,
+            "line": 12
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 6,
+            "line": 33
+          },
+          {
+            "name": "anonymous",
+            "lines": 8,
+            "statements": 6,
+            "line": 42
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 45
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 46
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 17,
+          "statements": 7,
+          "line": 12
+        }
+      },
+      "maintainabilityIndex": 47.35
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/metrics/nesting.ts",
+      "fileSize": 2486,
+      "linesOfCode": 90,
+      "complexity": {
+        "total": 32,
+        "average": 4.57,
+        "max": 12,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 12,
+            "line": 13,
+            "column": 2
+          },
+          {
+            "name": "calculateDepth",
+            "complexity": 12,
+            "line": 22,
+            "column": 27
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 69,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 71,
+            "column": 30
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 78,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 85,
+            "column": 46
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 87,
+            "column": 6
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 8,
+        "averageDepth": 3.69,
+        "deepestLocation": {
+          "line": 38,
+          "column": 19
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 52,
+            "statements": 26,
+            "line": 13
+          },
+          {
+            "name": "calculateDepth",
+            "lines": 34,
+            "statements": 19,
+            "line": 22
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 5,
+            "line": 69
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 71
+          },
+          {
+            "name": "anonymous",
+            "lines": 22,
+            "statements": 4,
+            "line": 78
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 85
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 87
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 52,
+          "statements": 26,
+          "line": 13
+        }
+      },
+      "maintainabilityIndex": 33.69
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/parser/ast-parser.ts",
+      "fileSize": 1031,
+      "linesOfCode": 39,
+      "complexity": {
+        "total": 5,
+        "average": 2.5,
+        "max": 4,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 11,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 4,
+            "line": 28,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 2,
+        "deepestLocation": {
+          "line": 29,
+          "column": 8
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 13,
+            "statements": 2,
+            "line": 11
+          },
+          {
+            "name": "anonymous",
+            "lines": 16,
+            "statements": 7,
+            "line": 28
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 16,
+          "statements": 7,
+          "line": 28
+        }
+      },
+      "maintainabilityIndex": 48.42
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/parser/index.ts",
+      "fileSize": 91,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/parser/visitor.ts",
+      "fileSize": 3256,
+      "linesOfCode": 113,
+      "complexity": {
+        "total": 31,
+        "average": 6.2,
+        "max": 13,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 23,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 13,
+            "line": 48,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 80,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 7,
+            "line": 98,
+            "column": 2
+          },
+          {
+            "name": "visitor",
+            "complexity": 7,
+            "line": 101,
+            "column": 20
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 7,
+        "averageDepth": 2.75,
+        "deepestLocation": {
+          "line": 64,
+          "column": 32
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 21,
+            "statements": 13,
+            "line": 23
+          },
+          {
+            "name": "anonymous",
+            "lines": 28,
+            "statements": 17,
+            "line": 48
+          },
+          {
+            "name": "anonymous",
+            "lines": 14,
+            "statements": 9,
+            "line": 80
+          },
+          {
+            "name": "anonymous",
+            "lines": 33,
+            "statements": 17,
+            "line": 98
+          },
+          {
+            "name": "visitor",
+            "lines": 20,
+            "statements": 9,
+            "line": 101
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 33,
+          "statements": 17,
+          "line": 98
+        }
+      },
+      "maintainabilityIndex": 30.83
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/reporters/console-reporter.ts",
+      "fileSize": 7878,
+      "linesOfCode": 217,
+      "complexity": {
+        "total": 44,
+        "average": 2.32,
+        "max": 5,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 15,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 25,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 33,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 77,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 113,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 129,
+            "column": 42
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 141,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 143,
+            "column": 14
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 161,
+            "column": 27
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 174,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 179,
+            "column": 31
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 189,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 5,
+            "line": 196,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 4,
+            "line": 204,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 214,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 220,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 226,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 4,
+            "line": 232,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 5,
+            "line": 239,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 1.63,
+        "deepestLocation": {
+          "line": 114,
+          "column": 40
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 9,
+            "statements": 8,
+            "line": 15
+          },
+          {
+            "name": "anonymous",
+            "lines": 7,
+            "statements": 6,
+            "line": 25
+          },
+          {
+            "name": "anonymous",
+            "lines": 43,
+            "statements": 6,
+            "line": 33
+          },
+          {
+            "name": "anonymous",
+            "lines": 35,
+            "statements": 10,
+            "line": 77
+          },
+          {
+            "name": "anonymous",
+            "lines": 27,
+            "statements": 13,
+            "line": 113
+          },
+          {
+            "name": "anonymous",
+            "lines": 7,
+            "statements": 2,
+            "line": 129
+          },
+          {
+            "name": "anonymous",
+            "lines": 32,
+            "statements": 14,
+            "line": 141
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 143
+          },
+          {
+            "name": "anonymous",
+            "lines": 8,
+            "statements": 2,
+            "line": 161
+          },
+          {
+            "name": "anonymous",
+            "lines": 14,
+            "statements": 10,
+            "line": 174
+          },
+          {
+            "name": "anonymous",
+            "lines": 8,
+            "statements": 5,
+            "line": 179
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 5,
+            "line": 189
+          },
+          {
+            "name": "anonymous",
+            "lines": 7,
+            "statements": 10,
+            "line": 196
+          },
+          {
+            "name": "anonymous",
+            "lines": 9,
+            "statements": 10,
+            "line": 204
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 6,
+            "line": 214
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 6,
+            "line": 220
+          },
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 6,
+            "line": 226
+          },
+          {
+            "name": "anonymous",
+            "lines": 6,
+            "statements": 8,
+            "line": 232
+          },
+          {
+            "name": "anonymous",
+            "lines": 14,
+            "statements": 7,
+            "line": 239
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 43,
+          "statements": 6,
+          "line": 33
+        }
+      },
+      "maintainabilityIndex": 20.52
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/reporters/index.ts",
+      "fileSize": 106,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/reporters/json-reporter.ts",
+      "fileSize": 510,
+      "linesOfCode": 20,
+      "complexity": {
+        "total": 2,
+        "average": 1,
+        "max": 1,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 12,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 20,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 1,
+        "averageDepth": 1,
+        "deepestLocation": {
+          "line": 12,
+          "column": 59
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 12
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 20
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 4,
+          "statements": 3,
+          "line": 12
+        }
+      },
+      "maintainabilityIndex": 57.79
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/scanner/file-scanner.ts",
+      "fileSize": 1554,
+      "linesOfCode": 49,
+      "complexity": {
+        "total": 7,
+        "average": 2.33,
+        "max": 3,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 20,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 3,
+            "line": 29,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 55,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 1.67,
+        "deepestLocation": {
+          "line": 30,
+          "column": 37
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 5,
+            "statements": 4,
+            "line": 20
+          },
+          {
+            "name": "anonymous",
+            "lines": 22,
+            "statements": 11,
+            "line": 29
+          },
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 55
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 22,
+          "statements": 11,
+          "line": 29
+        }
+      },
+      "maintainabilityIndex": 45.11
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/scanner/index.ts",
+      "fileSize": 67,
+      "linesOfCode": 4,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 80.41
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/suggestions/generator.ts",
+      "fileSize": 441,
+      "linesOfCode": 17,
+      "complexity": {
+        "total": 2,
+        "average": 1,
+        "max": 1,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 11,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 18,
+            "column": 2
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 1,
+        "averageDepth": 1,
+        "deepestLocation": {
+          "line": 11,
+          "column": 16
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 11
+          },
+          {
+            "name": "anonymous",
+            "lines": 3,
+            "statements": 2,
+            "line": 18
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 3,
+          "statements": 2,
+          "line": 11
+        }
+      },
+      "maintainabilityIndex": 59.99
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/suggestions/index.ts",
+      "fileSize": 93,
+      "linesOfCode": 5,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 77.16
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/suggestions/rules.ts",
+      "fileSize": 2626,
+      "linesOfCode": 63,
+      "complexity": {
+        "total": 15,
+        "average": 1.67,
+        "max": 6,
+        "functions": [
+          {
+            "name": "anonymous",
+            "complexity": 6,
+            "line": 12,
+            "column": 2
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 16,
+            "column": 6
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 24,
+            "column": 39
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 30,
+            "column": 6
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 38,
+            "column": 36
+          },
+          {
+            "name": "anonymous",
+            "complexity": 2,
+            "line": 43,
+            "column": 43
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 53,
+            "column": 37
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 59,
+            "column": 6
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 67,
+            "column": 43
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 2.18,
+        "deepestLocation": {
+          "line": 19,
+          "column": 40
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "anonymous",
+            "lines": 62,
+            "statements": 22,
+            "line": 12
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 16
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 24
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 30
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 38
+          },
+          {
+            "name": "anonymous",
+            "lines": 4,
+            "statements": 3,
+            "line": 43
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 53
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 59
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 67
+          }
+        ],
+        "longestFunction": {
+          "name": "anonymous",
+          "lines": 62,
+          "statements": 22,
+          "line": 12
+        }
+      },
+      "maintainabilityIndex": 40.7
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/types/analysis.ts",
+      "fileSize": 1228,
+      "linesOfCode": 54,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 44.62
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/types/config.ts",
+      "fileSize": 899,
+      "linesOfCode": 57,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 43.91
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/types/index.ts",
+      "fileSize": 122,
+      "linesOfCode": 6,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 74.55
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/types/metrics.ts",
+      "fileSize": 1085,
+      "linesOfCode": 55,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 44.38
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/utils/constants.ts",
+      "fileSize": 1011,
+      "linesOfCode": 36,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 50.02
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/utils/file-utils.ts",
+      "fileSize": 1530,
+      "linesOfCode": 54,
+      "complexity": {
+        "total": 15,
+        "average": 1.5,
+        "max": 2,
+        "functions": [
+          {
+            "name": "fileExists",
+            "complexity": 2,
+            "line": 9,
+            "column": 7
+          },
+          {
+            "name": "isDirectory",
+            "complexity": 2,
+            "line": 17,
+            "column": 7
+          },
+          {
+            "name": "readFileContent",
+            "complexity": 2,
+            "line": 25,
+            "column": 7
+          },
+          {
+            "name": "getFileSize",
+            "complexity": 2,
+            "line": 33,
+            "column": 7
+          },
+          {
+            "name": "isSupportedFile",
+            "complexity": 1,
+            "line": 41,
+            "column": 7
+          },
+          {
+            "name": "getRelativePath",
+            "complexity": 1,
+            "line": 46,
+            "column": 7
+          },
+          {
+            "name": "countLines",
+            "complexity": 1,
+            "line": 50,
+            "column": 7
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 51,
+            "column": 36
+          },
+          {
+            "name": "ensureDirectory",
+            "complexity": 2,
+            "line": 54,
+            "column": 7
+          },
+          {
+            "name": "writeFile",
+            "complexity": 1,
+            "line": 60,
+            "column": 7
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 3,
+        "averageDepth": 2,
+        "deepestLocation": {
+          "line": 10,
+          "column": 6
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "fileExists",
+            "lines": 7,
+            "statements": 6,
+            "line": 9
+          },
+          {
+            "name": "isDirectory",
+            "lines": 7,
+            "statements": 6,
+            "line": 17
+          },
+          {
+            "name": "readFileContent",
+            "lines": 7,
+            "statements": 6,
+            "line": 25
+          },
+          {
+            "name": "getFileSize",
+            "lines": 7,
+            "statements": 6,
+            "line": 33
+          },
+          {
+            "name": "isSupportedFile",
+            "lines": 4,
+            "statements": 3,
+            "line": 41
+          },
+          {
+            "name": "getRelativePath",
+            "lines": 3,
+            "statements": 2,
+            "line": 46
+          },
+          {
+            "name": "countLines",
+            "lines": 3,
+            "statements": 2,
+            "line": 50
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 51
+          },
+          {
+            "name": "ensureDirectory",
+            "lines": 5,
+            "statements": 4,
+            "line": 54
+          },
+          {
+            "name": "writeFile",
+            "lines": 5,
+            "statements": 4,
+            "line": 60
+          }
+        ],
+        "longestFunction": {
+          "name": "fileExists",
+          "lines": 7,
+          "statements": 6,
+          "line": 9
+        }
+      },
+      "maintainabilityIndex": 42.74
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/utils/index.ts",
+      "fileSize": 134,
+      "linesOfCode": 6,
+      "complexity": {
+        "total": 0,
+        "average": 0,
+        "max": 0,
+        "functions": []
+      },
+      "nesting": {
+        "maxDepth": 0,
+        "averageDepth": 0,
+        "deepestLocation": {
+          "line": 0,
+          "column": 0
+        }
+      },
+      "length": {
+        "functions": [],
+        "longestFunction": null
+      },
+      "maintainabilityIndex": 74.55
+    },
+    {
+      "filePath": "/home/chow/Desktop/code-score/src/utils/math-utils.ts",
+      "fileSize": 1405,
+      "linesOfCode": 33,
+      "complexity": {
+        "total": 17,
+        "average": 1.55,
+        "max": 3,
+        "functions": [
+          {
+            "name": "clamp",
+            "complexity": 1,
+            "line": 5,
+            "column": 7
+          },
+          {
+            "name": "normalizeToTen",
+            "complexity": 2,
+            "line": 9,
+            "column": 7
+          },
+          {
+            "name": "average",
+            "complexity": 2,
+            "line": 14,
+            "column": 7
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 16,
+            "column": 24
+          },
+          {
+            "name": "median",
+            "complexity": 3,
+            "line": 19,
+            "column": 7
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 21,
+            "column": 35
+          },
+          {
+            "name": "roundTo",
+            "complexity": 1,
+            "line": 26,
+            "column": 7
+          },
+          {
+            "name": "weightedAverage",
+            "complexity": 3,
+            "line": 31,
+            "column": 7
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 33,
+            "column": 37
+          },
+          {
+            "name": "anonymous",
+            "complexity": 1,
+            "line": 34,
+            "column": 36
+          },
+          {
+            "name": "toPercentage",
+            "complexity": 1,
+            "line": 38,
+            "column": 7
+          }
+        ]
+      },
+      "nesting": {
+        "maxDepth": 2,
+        "averageDepth": 1.3,
+        "deepestLocation": {
+          "line": 15,
+          "column": 2
+        }
+      },
+      "length": {
+        "functions": [
+          {
+            "name": "clamp",
+            "lines": 3,
+            "statements": 2,
+            "line": 5
+          },
+          {
+            "name": "normalizeToTen",
+            "lines": 4,
+            "statements": 3,
+            "line": 9
+          },
+          {
+            "name": "average",
+            "lines": 4,
+            "statements": 4,
+            "line": 14
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 16
+          },
+          {
+            "name": "median",
+            "lines": 6,
+            "statements": 6,
+            "line": 19
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 21
+          },
+          {
+            "name": "roundTo",
+            "lines": 4,
+            "statements": 3,
+            "line": 26
+          },
+          {
+            "name": "weightedAverage",
+            "lines": 6,
+            "statements": 6,
+            "line": 31
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 33
+          },
+          {
+            "name": "anonymous",
+            "lines": 1,
+            "statements": 0,
+            "line": 34
+          },
+          {
+            "name": "toPercentage",
+            "lines": 3,
+            "statements": 2,
+            "line": 38
+          }
+        ],
+        "longestFunction": {
+          "name": "median",
+          "lines": 6,
+          "statements": 6,
+          "line": 19
+        }
+      },
+      "maintainabilityIndex": 49.03
+    }
+  ],
+  "issues": [
+    {
+      "file": "analyzer/project-analyzer.ts",
+      "line": 99,
+      "severity": "medium",
+      "type": "nesting",
+      "message": "Deep nesting detected (5 levels)",
+      "currentValue": 5,
+      "threshold": 4
+    },
+    {
+      "file": "analyzer/project-analyzer.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 24.24,
+      "threshold": 50
+    },
+    {
+      "file": "analyzer/scorer.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 37.94,
+      "threshold": 50
+    },
+    {
+      "file": "cli/commands/analyze.ts",
+      "line": 72,
+      "severity": "medium",
+      "type": "nesting",
+      "message": "Deep nesting detected (7 levels)",
+      "currentValue": 7,
+      "threshold": 4
+    },
+    {
+      "file": "cli/commands/analyze.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 39.06,
+      "threshold": 50
+    },
+    {
+      "file": "cli/ui/spinner.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 48.58,
+      "threshold": 50
+    },
+    {
+      "file": "metrics/calculator.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 43.14,
+      "threshold": 50
+    },
+    {
+      "file": "metrics/complexity.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 35.83,
+      "threshold": 50
+    },
+    {
+      "file": "metrics/length.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 43.23,
+      "threshold": 50
+    },
+    {
+      "file": "metrics/maintainability.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 47.35,
+      "threshold": 50
+    },
+    {
+      "file": "metrics/nesting.ts",
+      "line": 38,
+      "severity": "medium",
+      "type": "nesting",
+      "message": "Deep nesting detected (8 levels)",
+      "currentValue": 8,
+      "threshold": 4
+    },
+    {
+      "file": "metrics/nesting.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 33.69,
+      "threshold": 50
+    },
+    {
+      "file": "parser/ast-parser.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 48.42,
+      "threshold": 50
+    },
+    {
+      "file": "parser/visitor.ts",
+      "line": 64,
+      "severity": "medium",
+      "type": "nesting",
+      "message": "Deep nesting detected (7 levels)",
+      "currentValue": 7,
+      "threshold": 4
+    },
+    {
+      "file": "parser/visitor.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 30.83,
+      "threshold": 50
+    },
+    {
+      "file": "reporters/console-reporter.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 20.52,
+      "threshold": 50
+    },
+    {
+      "file": "scanner/file-scanner.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 45.11,
+      "threshold": 50
+    },
+    {
+      "file": "suggestions/rules.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 40.7,
+      "threshold": 50
+    },
+    {
+      "file": "types/analysis.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 44.62,
+      "threshold": 50
+    },
+    {
+      "file": "types/config.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 43.91,
+      "threshold": 50
+    },
+    {
+      "file": "types/metrics.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 44.38,
+      "threshold": 50
+    },
+    {
+      "file": "utils/file-utils.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 42.74,
+      "threshold": 50
+    },
+    {
+      "file": "utils/math-utils.ts",
+      "line": 1,
+      "severity": "high",
+      "type": "maintainability",
+      "message": "Low maintainability index",
+      "currentValue": 49.03,
+      "threshold": 50
+    }
+  ],
+  "suggestions": [
+    {
+      "title": "Reduce Nesting Depth",
+      "description": "4 file(s) have deep nesting. Use early returns, guard clauses, or extract nested logic into separate functions.",
+      "severity": "medium",
+      "files": [
+        "/home/chow/Desktop/code-score/src/analyzer/project-analyzer.ts",
+        "/home/chow/Desktop/code-score/src/cli/commands/analyze.ts",
+        "/home/chow/Desktop/code-score/src/metrics/nesting.ts",
+        "/home/chow/Desktop/code-score/src/parser/visitor.ts"
+      ],
+      "impact": "readability"
+    },
+    {
+      "title": "Split Long Functions",
+      "description": "5 file(s) contain very long functions. Break them into smaller, focused functions with single responsibilities.",
+      "severity": "medium",
+      "files": [
+        "/home/chow/Desktop/code-score/src/analyzer/project-analyzer.ts",
+        "/home/chow/Desktop/code-score/src/cli/commands/analyze.ts",
+        "/home/chow/Desktop/code-score/src/metrics/complexity.ts",
+        "/home/chow/Desktop/code-score/src/metrics/nesting.ts",
+        "/home/chow/Desktop/code-score/src/suggestions/rules.ts"
+      ],
+      "impact": "testability"
+    },
+    {
+      "title": "Improve Code Maintainability",
+      "description": "19 file(s) have low maintainability scores. Focus on simplifying logic, reducing complexity, and improving code organization.",
+      "severity": "high",
+      "files": [
+        "/home/chow/Desktop/code-score/src/analyzer/project-analyzer.ts",
+        "/home/chow/Desktop/code-score/src/analyzer/scorer.ts",
+        "/home/chow/Desktop/code-score/src/cli/commands/analyze.ts",
+        "/home/chow/Desktop/code-score/src/cli/ui/spinner.ts",
+        "/home/chow/Desktop/code-score/src/metrics/calculator.ts",
+        "/home/chow/Desktop/code-score/src/metrics/complexity.ts",
+        "/home/chow/Desktop/code-score/src/metrics/length.ts",
+        "/home/chow/Desktop/code-score/src/metrics/maintainability.ts",
+        "/home/chow/Desktop/code-score/src/metrics/nesting.ts",
+        "/home/chow/Desktop/code-score/src/parser/ast-parser.ts",
+        "/home/chow/Desktop/code-score/src/parser/visitor.ts",
+        "/home/chow/Desktop/code-score/src/reporters/console-reporter.ts",
+        "/home/chow/Desktop/code-score/src/scanner/file-scanner.ts",
+        "/home/chow/Desktop/code-score/src/suggestions/rules.ts",
+        "/home/chow/Desktop/code-score/src/types/analysis.ts",
+        "/home/chow/Desktop/code-score/src/types/config.ts",
+        "/home/chow/Desktop/code-score/src/types/metrics.ts",
+        "/home/chow/Desktop/code-score/src/utils/file-utils.ts",
+        "/home/chow/Desktop/code-score/src/utils/math-utils.ts"
+      ],
+      "impact": "maintainability"
+    }
+  ],
+  "riskyFiles": [
+    {
+      "file": "metrics/nesting.ts",
+      "score": 4.82,
+      "reasons": [
+        "Low maintainability",
+        "Deep nesting"
+      ]
+    },
+    {
+      "file": "parser/visitor.ts",
+      "score": 4.88,
+      "reasons": [
+        "Low maintainability",
+        "Deep nesting"
+      ]
+    }
+  ]
+}
