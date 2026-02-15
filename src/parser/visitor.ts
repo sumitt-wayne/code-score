@@ -6,8 +6,7 @@ import traverse from '@babel/traverse';
 import { NodePath } from '@babel/traverse';
 import { File, Function as BabelFunction } from '@babel/types';
 
-// Handle default export in ESM
-const traverseFunc = typeof traverse === 'function' ? traverse : (traverse as any).default;
+const traverseFunc = typeof traverse === 'function' ? traverse : (traverse as unknown as { default: typeof traverse }).default;
 
 export interface FunctionInfo {
   name: string;
@@ -17,34 +16,27 @@ export interface FunctionInfo {
 }
 
 export class ASTVisitor {
-  /**
-   * Find all functions in the AST
-   */
   findFunctions(ast: File): FunctionInfo[] {
     const functions: FunctionInfo[] = [];
-    const self = this;
 
     traverseFunc(ast, {
-      FunctionDeclaration(path: NodePath) {
-        functions.push(self.extractFunctionInfo(path as NodePath<BabelFunction>));
+      FunctionDeclaration: (path: NodePath) => {
+        functions.push(this.extractFunctionInfo(path as NodePath<BabelFunction>));
       },
-      FunctionExpression(path: NodePath) {
-        functions.push(self.extractFunctionInfo(path as NodePath<BabelFunction>));
+      FunctionExpression: (path: NodePath) => {
+        functions.push(this.extractFunctionInfo(path as NodePath<BabelFunction>));
       },
-      ArrowFunctionExpression(path: NodePath) {
-        functions.push(self.extractFunctionInfo(path as NodePath<BabelFunction>));
+      ArrowFunctionExpression: (path: NodePath) => {
+        functions.push(this.extractFunctionInfo(path as NodePath<BabelFunction>));
       },
-      ClassMethod(path: NodePath) {
-        functions.push(self.extractFunctionInfo(path as NodePath<BabelFunction>));
+      ClassMethod: (path: NodePath) => {
+        functions.push(this.extractFunctionInfo(path as NodePath<BabelFunction>));
       },
     });
 
     return functions;
   }
 
-  /**
-   * Extract function information
-   */
   private extractFunctionInfo(path: NodePath<BabelFunction>): FunctionInfo {
     const node = path.node;
     const loc = node.loc?.start || { line: 0, column: 0 };
@@ -74,9 +66,6 @@ export class ASTVisitor {
     };
   }
 
-  /**
-   * Count statements in a function
-   */
   countStatements(functionPath: NodePath<BabelFunction>): number {
     let count = 0;
 
@@ -92,9 +81,6 @@ export class ASTVisitor {
     return count;
   }
 
-  /**
-   * Calculate maximum nesting depth
-   */
   calculateNestingDepth(node: NodePath): number {
     let maxDepth = 0;
 

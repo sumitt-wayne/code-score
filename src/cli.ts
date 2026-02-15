@@ -8,10 +8,7 @@ import { APP_NAME, APP_VERSION, APP_DESCRIPTION } from './utils/constants';
 
 const program = new Command();
 
-program
-  .name(APP_NAME)
-  .description(APP_DESCRIPTION)
-  .version(APP_VERSION);
+program.name(APP_NAME).description(APP_DESCRIPTION).version(APP_VERSION);
 
 program.addCommand(createAnalyzeCommand());
 

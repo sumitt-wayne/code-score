@@ -105,8 +105,8 @@ async function openInBrowser(filePath: string): Promise<void> {
     process.platform === 'win32'
       ? `start ${fullPath}`
       : process.platform === 'darwin'
-      ? `open ${fullPath}`
-      : `xdg-open ${fullPath}`;
+        ? `open ${fullPath}`
+        : `xdg-open ${fullPath}`;
 
   try {
     await execAsync(command);

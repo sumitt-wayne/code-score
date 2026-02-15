@@ -566,12 +566,12 @@ export class HTMLReporter {
       grade === SCORE_GRADES.EXCELLENT
         ? 'badge-excellent'
         : grade === SCORE_GRADES.GOOD
-        ? 'badge-good'
-        : grade === SCORE_GRADES.FAIR
-        ? 'badge-fair'
-        : grade === SCORE_GRADES.POOR
-        ? 'badge-poor'
-        : 'badge-critical';
+          ? 'badge-good'
+          : grade === SCORE_GRADES.FAIR
+            ? 'badge-fair'
+            : grade === SCORE_GRADES.POOR
+              ? 'badge-poor'
+              : 'badge-critical';
 
     return `<span class="score-badge ${className}">${grade.label}</span>`;
   }

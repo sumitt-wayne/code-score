@@ -83,13 +83,10 @@ export class NestingCalculator {
     }>
   ): NestingMetric {
     const allDepths = functionResults.flatMap((r) => r.depths);
-    const maxResult = functionResults.reduce(
-      (max, r) => (r.maxDepth > max.maxDepth ? r : max),
-      {
-        maxDepth: 0,
-        location: { line: 0, column: 0 },
-      }
-    );
+    const maxResult = functionResults.reduce((max, r) => (r.maxDepth > max.maxDepth ? r : max), {
+      maxDepth: 0,
+      location: { line: 0, column: 0 },
+    });
 
     return {
       maxDepth: maxResult.maxDepth,
